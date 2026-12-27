@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#090e1a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="PhysiCraft" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <link rel="apple-touch-icon" href="./icon.svg" />
+  <title>PhysiCraft Boss Hub — Hoạt Họa Agent & Báo Cáo Ngày</title>
+  <style>
+    :root {
+      --bg: #090e1a;
+      --card: #11192c;
+      --card2: #17223a;
+      --border: #263554;
+      --fg: #f1f5f9;
+      --muted: #94a3b8;
+      --cyan: #38bdf8;
+      --gold: #fbbf24;
+      --green: #34d399;
+      --rose: #fb7185;
+      --purple: #a78bfa;
+      --orange: #fb923c;
+    }
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at top center, #13203d 0%, var(--bg) 55%);
+      color: var(--fg);
+      min-height: 100vh;
+      padding-bottom: env(safe-area-inset-bottom, 20px);
+    }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 14px 14px 28px; }
+    .topbar {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      margin-bottom: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .brand img { width: 38px; height: 38px; border-radius: 10px; flex-shrink: 0; }
+    .brand h1 { margin: 0; font-size: 16px; line-height: 1.2; letter-spacing: 0.2px; }
+    .brand .sub { font-size: 12px; color: var(--muted); margin-top: 2px; }
+    .btn {
+      background: var(--card2); color: var(--fg); border: 1px solid var(--border);
+      border-radius: 10px; padding: 8px 12px; font-size: 13px; font-weight: 600;
+      cursor: pointer; white-space: nowrap;
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-primary { background: rgba(56, 189, 248, 0.16); border-color: var(--cyan); color: var(--cyan); }
+    .tabs {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px;
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 5px; margin-bottom: 14px;
+    }
+    .tab {
+      border: 0; background: transparent; color: var(--muted); font-size: 13px; font-weight: 600;
+      padding: 10px 6px; border-radius: 10px; cursor: pointer; transition: 0.18s;
+    }
+    .tab.active { background: var(--card2); color: var(--cyan); box-shadow: inset 0 0 0 1px rgba(56,189,248,0.45); }
+    .panel { display: none; }
+    .panel.active { display: block; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+      padding: 14px; margin-bottom: 12px;
+    }
+    .ctrl-row {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 10px; padding-bottom: 10px; margin-bottom: 10px; border-bottom: 1px solid var(--border);
+      font-size: 13px;
+    }
+    .pill {
+      display: inline-flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 600;
+      padding: 4px 10px; border-radius: 999px; background: rgba(251, 191, 36, 0.15); color: var(--gold);
+    }
+    .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 8px var(--green); }
+    .slider-box { display: flex; align-items: center; gap: 8px; color: var(--muted); font-size: 12px; }
+    input[type=range] { accent-color: var(--cyan); width: 135px; }
+    .clock { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-weight: 700; color: var(--fg); font-size: 13px; min-width: 44px; text-align: right; }
+    #stage { display: block; width: 100%; border-radius: 12px; cursor: pointer; touch-action: manipulation; }
+    .inspector {
+      margin-top: 10px; padding: 12px; border-radius: 12px;
+      background: var(--card2); border: 1px solid rgba(56,189,248,0.3);
+    }
+    .ins-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+    .ins-title { font-weight: 700; font-size: 14px; color: var(--fg); }
+    .ins-stat { font-family: ui-monospace, Consolas, monospace; font-size: 12px; font-weight: 700; color: var(--cyan); }
+    .ins-desc { font-size: 13px; color: var(--muted); margin-top: 5px; line-height: 1.45; }
+
+    /* KPI Grid */
+    .kpi-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 12px; }
+    @media (min-width: 680px) { .kpi-grid { grid-template-columns: repeat(4, 1fr); } }
+    .kpi {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 12px;
+    }
+    .kpi .k-lbl { font-size: 12px; color: var(--muted); }
+    .kpi .k-val { font-size: 22px; font-weight: 800; margin: 4px 0 2px; font-variant-numeric: tabular-nums; }
+    .kpi .k-sub { font-size: 12px; color: var(--green); }
+
+    /* Growth Bars */
+    .bars { display: flex; align-items: flex-end; gap: 12px; height: 120px; padding-top: 22px; }
+    .bar-col { flex: 1; display: flex; flex-direction: column; align-items: center; height: 100%; justify-content: flex-end; }
+    .bar-val { font-size: 12px; font-weight: 700; color: var(--gold); margin-bottom: 4px; font-variant-numeric: tabular-nums; }
+    .bar-fill { width: 100%; max-width: 58px; border-radius: 8px 8px 4px 4px; background: linear-gradient(180deg, var(--cyan), #2563eb); min-height: 10px; transition: height 0.4s; }
+    .bar-date { font-size: 12px; color: var(--muted); margin-top: 6px; }
+
+    /* Channel Cards */
+    .ch-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    @media (min-width: 680px) { .ch-grid { grid-template-columns: repeat(2, 1fr); } }
+    .ch-card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 12px;
+      border-left: 4px solid var(--cyan);
+    }
+    .ch-card.hot { border-left-color: var(--gold); }
+    .ch-card.good { border-left-color: var(--green); }
+    .ch-card.test { border-left-color: var(--purple); }
+    .ch-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .ch-name { font-weight: 700; font-size: 14px; }
+    .ch-plat { font-size: 12px; color: var(--muted); }
+    .ch-badge { font-size: 11px; font-weight: 700; padding: 3px 8px; border-radius: 999px; background: var(--card2); color: var(--cyan); white-space: nowrap; }
+    .ch-metrics { display: flex; flex-wrap: wrap; gap: 8px 14px; margin: 8px 0 6px; font-size: 13px; font-weight: 600; }
+    .ch-delta { color: var(--green); font-size: 12px; }
+    .ch-detail { font-size: 12px; color: var(--muted); line-height: 1.4; }
+
+    /* Timeline & Reminders */
+    .tl-item {
+      display: flex; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 13px;
+    }
+    .tl-item:last-child { border-bottom: 0; }
+    .tl-time {
+      font-family: ui-monospace, Consolas, monospace; font-weight: 800; color: var(--gold);
+      min-width: 50px;
+    }
+    .tl-ch { font-weight: 700; color: var(--cyan); }
+    .tl-task { color: var(--fg); margin-top: 2px; line-height: 1.4; }
+    .rem-item {
+      padding: 10px 12px; border-radius: 12px; background: var(--card2);
+      border-left: 3px solid var(--gold); margin-bottom: 8px; font-size: 13px; line-height: 1.45;
+    }
+    .tip {
+      font-size: 12px; color: var(--muted); text-align: center; padding: 10px;
+      border-radius: 12px; border: 1px dashed var(--border); margin-top: 8px; line-height: 1.45;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand">
+        <img src="./icon.svg" alt="PhysiCraft" />
+        <div>
+          <h1>PhysiCraft Boss Hub</h1>
+          <div id="updatedTxt" class="sub">Đang tải số liệu mới nhất...</div>
+        </div>
+      </div>
+      <button id="refreshBtn" class="btn btn-primary" type="button">Làm mới</button>
+    </div>
+
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="anim" type="button">Hoạt họa Agent</button>
+      <button class="tab" data-tab="report" type="button">Báo cáo 10 Kênh</button>
+      <button class="tab" data-tab="plan" type="button">Lịch & Nhắc việc</button>
+    </div>
+
+    <!-- TAB 1: LIVE AGENT ORCHESTRATION ANIMATION -->
+    <section id="tab-anim" class="panel active">
+      <div class="card">
+        <div class="ctrl-row">
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <button id="toggleBtn" class="btn" type="button">Tạm dừng</button>
+            <span id="phasePill" class="pill"><span class="dot"></span><span id="phaseTxt">Giờ vàng Phát sóng</span></span>
+          </div>
+          <div class="slider-box">
+            <span>Giờ:</span>
+            <input id="timeSlider" type="range" min="420" max="1350" step="5" value="1200" />
+            <span id="clockTxt" class="clock">20:00</span>
+          </div>
+        </div>
+
+        <canvas id="stage"></canvas>
+
+        <div class="inspector">
+          <div class="ins-top">
+            <span id="infoTitle" class="ins-title">Agent Tổng — Chuyên Gia MMO</span>
+            <span id="infoStat" class="ins-stat">10 Kênh · Đệm 13–29 ngày</span>
+          </div>
+          <div id="infoDesc" class="ins-desc">Chạm vào bất kỳ Agent nào trên sơ đồ hoạt họa để xem nhiệm vụ và số liệu thực tế!</div>
+        </div>
+      </div>
+      <div class="tip">
+        Mẹo cài thành <strong>Nút App trên điện thoại</strong>: Mở trang này trên Safari (iPhone) hoặc Chrome (Android) → bấm <strong>Chia sẻ / Menu ⋮</strong> → chọn <strong>Thêm vào Màn hình chính</strong>!
+      </div>
+    </section>
+
+    <!-- TAB 2: DAILY 10-CHANNEL REPORT -->
+    <section id="tab-report" class="panel">
+      <div class="kpi-grid" id="kpiGrid"></div>
+
+      <div class="card">
+        <div style="font-weight:700;font-size:14px;margin-bottom:4px;">Đà Tăng Trưởng View Theo Ngày (48h)</div>
+        <div style="font-size:12px;color:var(--muted);">Tự động cập nhật mỗi tối lúc 21:00 GMT+7</div>
+        <div id="growthBars" class="bars"></div>
+      </div>
+
+      <div class="card" id="abCard" style="border-color:rgba(167,139,250,0.5);"></div>
+
+      <div id="channelGrid" class="ch-grid"></div>
+    </section>
+
+    <!-- TAB 3: TODAY SCHEDULE & NEVER-FORGET REMINDERS -->
+    <section id="tab-plan" class="panel">
+      <div class="card">
+        <div style="font-weight:700;font-size:14px;margin-bottom:8px;">Lịch Chạy Tự Động Hôm Nay</div>
+        <div id="todayList"></div>
+      </div>
+      <div class="card">
+        <div style="font-weight:700;font-size:14px;margin-bottom:10px;">Sổ Nhắc Việc Quan Trọng</div>
+        <div id="remList"></div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    // Tabs
+    document.querySelectorAll('.tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+        document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
+        if (btn.dataset.tab === 'anim') draw();
+      });
+    });
+
+    // Load live data.json (cache-busted so nightly 21:00 updates show immediately)
+    async function loadData() {
+      try {
+        const res = await fetch('./data.json?t=' + Date.now(), { cache: 'no-store' });
+        const d = await res.json();
+        renderReport(d);
+      } catch (err) {
+        document.getElementById('updatedTxt').textContent = 'Không tải được data.json — thử bấm Làm mới';
+      }
+    }
+
+    function renderReport(d) {
+      document.getElementById('updatedTxt').textContent = 'Cập nhật: ' + (d.updated_at || '');
+      const k = d.kpis || {};
+      document.getElementById('kpiGrid').innerHTML = `
+        <div class="kpi"><div class="k-lbl">Tổng View 48h</div><div class="k-val" style="color:var(--cyan)">${(k.total_views_48h || 0).toLocaleString('vi-VN')}</div><div class="k-sub">${k.views_delta || ''}</div></div>
+        <div class="kpi"><div class="k-lbl">Đệm Lịch An Toàn</div><div class="k-val" style="color:var(--green)">${k.buffer_range || '—'}</div><div class="k-sub">${k.active_channels || 10} kênh đang chạy</div></div>
+        <div class="kpi"><div class="k-lbl">Click / Đơn Shopee</div><div class="k-val" style="color:var(--gold)">${k.shopee_clicks || 0} / ${k.shopee_orders || 0}</div><div class="k-sub" style="color:var(--muted)">${k.shopee_note || ''}</div></div>
+        <div class="kpi"><div class="k-lbl">A/B Test Ngách Mới</div><div class="k-val" style="color:var(--purple);font-size:15px;line-height:1.25;">Đang chạy</div><div class="k-sub" style="color:var(--muted)">${k.ab_status || ''}</div></div>
+      `;
+
+      // Growth bars
+      const hist = d.history || [];
+      const maxV = Math.max(100, ...hist.map(x => x.views || 0));
+      document.getElementById('growthBars').innerHTML = hist.map(h => {
+        const pct = Math.max(8, Math.round(((h.views || 0) / maxV) * 100));
+        return `<div class="bar-col" title="${h.note || ''}">
+          <div class="bar-val">${(h.views || 0).toLocaleString('vi-VN')}</div>
+          <div class="bar-fill" style="height:${pct}%"></div>
+          <div class="bar-date">${h.date}</div>
+        </div>`;
+      }).join('');
+
+      // A/B Test card
+      const ab = d.ab_test || {};
+      document.getElementById('abCard').innerHTML = `
+        <div style="font-weight:700;font-size:14px;color:var(--purple);margin-bottom:8px;">${ab.title || 'A/B Test Ngách'}</div>
+        <div style="font-size:13px;margin-bottom:5px;"><strong>Vật lí / Đồ học tập:</strong> <span style="color:var(--cyan)">${ab.physics_avg || ''}</span></div>
+        <div style="font-size:13px;margin-bottom:6px;"><strong>Triết lí dạy con tuổi mới lớn:</strong> <span style="color:var(--gold)">${ab.parenting_avg || ''}</span></div>
+        <div style="font-size:12px;color:var(--muted);">${ab.verdict || ''}</div>
+      `;
+
+      // Channels
+      document.getElementById('channelGrid').innerHTML = (d.channels || []).map(c => `
+        <div class="ch-card ${c.status || ''}">
+          <div class="ch-head">
+            <div>
+              <div class="ch-name">${c.name}</div>
+              <div class="ch-plat">${c.platform} · ${c.followers}</div>
+            </div>
+            <span class="ch-badge">${c.buffer}</span>
+          </div>
+          <div class="ch-metrics">
+            <span>${c.views}</span>
+            <span class="ch-delta">${c.delta}</span>
+          </div>
+          <div class="ch-detail">${c.detail}</div>
+        </div>
+      `).join('');
+
+      // Today Schedule
+      document.getElementById('todayList').innerHTML = (d.today_schedule || []).map(s => `
+        <div class="tl-item">
+          <div class="tl-time">${s.time}</div>
+          <div><div class="tl-ch">${s.channel}</div><div class="tl-task">${s.task}</div></div>
+        </div>
+      `).join('');
+
+      // Reminders
+      document.getElementById('remList').innerHTML = (d.reminders || []).map(r => `
+        <div class="rem-item">${r}</div>
+      `).join('');
+    }
+
+    document.getElementById('refreshBtn').addEventListener('click', loadData);
+
+    // =========================================================================
+    // LIVE ANIMATED AGENT ORCHESTRATION CANVAS (Responsive Desktop + Portrait Phone!)
+    // =========================================================================
+    const canvas = document.getElementById('stage');
+    const ctx = canvas.getContext('2d');
+    const toggleBtn = document.getElementById('toggleBtn');
+    const timeSlider = document.getElementById('timeSlider');
+    const clockTxt = document.getElementById('clockTxt');
+    const phaseTxt = document.getElementById('phaseTxt');
+    const infoTitle = document.getElementById('infoTitle');
+    const infoStat = document.getElementById('infoStat');
+    const infoDesc = document.getElementById('infoDesc');
+
+    let playing = true, manualScrub = false, minutesOfDay = 1200, animT = 0, selectedId = 'chief';
+
+    const NODES = [
+      { id: 'sim', dx: 118, dy: 72, mx: 95, my: 72, r: 28, color: '#38bdf8',
+        label: 'SimEngineer', sub: '60fps + Long',
+        title: 'TrendScout & SimEngineer',
+        desc: 'Tự động dựng mô phỏng Vật lí 60fps & Video dài 16:9 chống trùng lặp. Đã xong trọn bộ 13 Shorts + 3 Video dài (Cơ, Áp suất, Quang học)!',
+        stat: '13 Shorts · 3 Long 16:9' },
+      { id: 'audit', dx: 118, dy: 170, mx: 205, my: 72, r: 28, color: '#34d399',
+        label: 'Auditor', sub: 'Kiểm định 6 lớp',
+        title: 'PhysicsSolutionAuditor (6 Lớp)',
+        desc: 'Đọc đề gốc Phú Thọ từ E:\\KHO VẬT LÍ, kiểm chứng toán học & hình vẽ 100% PASS trước khi xuất bản cho @PhysiCraftHSG.',
+        stat: '8/8 tập HSG 100% PASS' },
+      { id: 'growth', dx: 118, dy: 268, mx: 315, my: 72, r: 28, color: '#a78bfa',
+        label: 'GrowthBot', sub: 'Báo cáo 21:00',
+        title: 'ChannelGrowthAnalyst (Tự động 21:00)',
+        desc: 'Mỗi tối 21:00 tự quét 10 kênh, Click Shopee, so sánh A/B Test và đẩy số liệu mới thẳng lên Web App này & Telegram!',
+        stat: 'YT VN 721v · TT +775%' },
+      { id: 'chief', dx: 350, dy: 132, mx: 150, my: 205, r: 36, color: '#38bdf8',
+        label: 'AGENT TỔNG', sub: 'Điều phối 98%',
+        title: 'Agent Tổng — Điều Phối Kiếm Tiền',
+        desc: 'Sắp xếp lịch chạy 10 kênh, quản lý Sổ Nhắc Việc, phân bổ 1 file chạy đa sàn & báo cáo gọn cho Giám đốc.',
+        stat: '10 Kênh · Đệm 13–29 ngày' },
+      { id: 'director', dx: 350, dy: 262, mx: 270, my: 205, r: 30, color: '#fbbf24',
+        label: 'GIÁM ĐỐC', sub: 'Duyệt 10%',
+        title: 'Cổng Kiểm Duyệt Giám Đốc',
+        desc: 'Chỉ bấm DUYỆT kế hoạch & thao tác các bước bảo mật (QR, ngân hàng). Không mất thời gian canh đăng bài hằng ngày!',
+        stat: 'Đã khóa lịch 27/12–15/01' },
+      { id: 'fb', dx: 585, dy: 82, mx: 95, my: 340, r: 28, color: '#fb7185',
+        label: 'FB AffMgr', sub: 'FB #1 & #2',
+        title: 'FacebookAffiliateManager',
+        desc: 'FB #1 đã đăng LIVE Reels #2 kèm thẻ Shopee STEM 109k; FB #2 khóa 3 Reels Triết lí dạy con PAR01–03 (0% trùng!).',
+        stat: 'FB#1 160v · FB#2 PAR01–03' },
+      { id: 'threads', dx: 585, dy: 180, mx: 205, my: 340, r: 28, color: '#fb923c',
+        label: 'Threads/Tele', sub: 'Kéo người lạ',
+        title: 'Threads & Telegram Funnel Bot',
+        desc: '16 bài Threads tự động (12 Vật lí/Shopee + 4 bài A/B Test Triết lí 17:30) + Kênh t.me/physicraftvn gắn vào YT HSG!',
+        stat: '16 bài lịch · t.me sống' },
+      { id: 'yt', dx: 585, dy: 278, mx: 315, my: 340, r: 28, color: '#60a5fa',
+        label: 'YT & TikTok', sub: 'USD + Shop',
+        title: '3 Kênh YouTube & TikTok Studio',
+        desc: 'Đệm lịch 13–29 ngày; 6/6 HSG đủ Thumbnail & link Telegram; TikTok thêm 4 video bán hàng SELL01–04.',
+        stat: 'Lab 193v · VN 721v' },
+      { id: 'money', dx: 790, dy: 174, mx: 205, my: 460, r: 38, color: '#34d399',
+        label: 'DÒNG TIỀN', sub: 'Aff · PDF · USD',
+        title: '3 Nguồn Thu Online Hợp Nhất',
+        desc: '1) Affiliate Shopee/TikTok Shop (giá rẻ bán chạy) · 2) Bộ 16 Đề PDF Phú Thọ (lãi 95%) · 3) YouTube AdSense USD.',
+        stat: 'Mục tiêu: Đơn người lạ T1' },
+    ];
+
+    const LINKS = [
+      { from: 'sim', to: 'chief', phase: 'morning', color: '#38bdf8' },
+      { from: 'audit', to: 'chief', phase: 'morning', color: '#34d399' },
+      { from: 'growth', to: 'chief', phase: 'evening', color: '#a78bfa' },
+      { from: 'chief', to: 'director', phase: 'all', color: '#fbbf24' },
+      { from: 'director', to: 'chief', phase: 'all', color: '#34d399' },
+      { from: 'chief', to: 'fb', phase: 'prime', color: '#fb7185' },
+      { from: 'chief', to: 'threads', phase: 'midday', color: '#fb923c' },
+      { from: 'chief', to: 'yt', phase: 'prime', color: '#60a5fa' },
+      { from: 'fb', to: 'money', phase: 'prime', color: '#34d399' },
+      { from: 'threads', to: 'money', phase: 'midday', color: '#34d399' },
+      { from: 'yt', to: 'money', phase: 'prime', color: '#34d399' },
+      { from: 'money', to: 'growth', phase: 'evening', color: '#a78bfa' },
+    ];
+
+    const nodeMap = Object.fromEntries(NODES.map(n => [n.id, n]));
+
+    function getPhase(mins) {
+      if (mins < 660) return { key: 'morning', text: '07:00–11:00 · Sản xuất & Kiểm định' };
+      if (mins < 1020) return { key: 'midday', text: '11:45–17:00 · Threads + TikTok + Shopee' };
+      if (mins < 1260) return { key: 'prime', text: '17:30–21:00 · Giờ vàng YT · FB · Threads' };
+      return { key: 'evening', text: '21:00–22:30 · Quét Báo Cáo Ngày Tự Động' };
+    }
+
+    function fmtTime(mins) {
+      return String(Math.floor(mins / 60) % 24).padStart(2, '0') + ':' + String(Math.floor(mins % 60)).padStart(2, '0');
+    }
+
+    function getPos(n, mobile, sx, sy) {
+      return mobile ? { x: n.mx * sx, y: n.my * sy } : { x: n.dx * sx, y: n.dy * sy };
+    }
+
+    function quad(p0, cp, p1, t) {
+      const mt = 1 - t;
+      return { x: mt*mt*p0.x + 2*mt*t*cp.x + t*t*p1.x, y: mt*mt*p0.y + 2*mt*t*cp.y + t*t*p1.y };
+    }
+
+    function draw() {
+      const rect = canvas.getBoundingClientRect();
+      const cw = Math.max(300, Math.floor(rect.width));
+      const mobile = cw < 580;
+      const LW = mobile ? 410 : 900;
+      const LH = mobile ? 530 : 340;
+      const ch = mobile ? Math.round(cw * (LH / LW)) : 340;
+      canvas.style.height = ch + 'px';
+
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      if (canvas.width !== Math.floor(cw * dpr) || canvas.height !== Math.floor(ch * dpr)) {
+        canvas.width = Math.floor(cw * dpr);
+        canvas.height = Math.floor(ch * dpr);
+      }
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, cw, ch);
+
+      // Subtle background grid
+      ctx.fillStyle = '#0c1324';
+      ctx.fillRect(0, 0, cw, ch);
+      ctx.strokeStyle = 'rgba(56, 86, 132, 0.14)';
+      ctx.lineWidth = 1;
+      for (let gx = 0; gx < cw; gx += 36) { ctx.beginPath(); ctx.moveTo(gx, 0); ctx.lineTo(gx, ch); ctx.stroke(); }
+      for (let gy = 0; gy < ch; gy += 36) { ctx.beginPath(); ctx.moveTo(0, gy); ctx.lineTo(cw, gy); ctx.stroke(); }
+
+      const sx = cw / LW, sy = ch / LH;
+      const phase = getPhase(minutesOfDay);
+
+      // Section headers
+      ctx.font = '600 12px -apple-system, BlinkMacSystemFont, sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillStyle = '#94a3b8';
+      if (mobile) {
+        ctx.fillText('1. SẢN XUẤT & KIỂM ĐỊNH', cw / 2, 22);
+        ctx.fillText('2. ĐIỀU HÀNH & DUYỆT', cw / 2, 148);
+        ctx.fillText('3. PHÂN PHỐI 10 KÊNH', cw / 2, 282);
+        ctx.fillText('4. DÒNG TIỀN ONLINE', cw / 2, 405);
+      } else {
+        ctx.fillText('SẢN XUẤT & KIỂM ĐỊNH', 118 * sx, 22);
+        ctx.fillText('TRUNG TÂM ĐIỀU HÀNH', 350 * sx, 22);
+        ctx.fillText('PHÂN PHỐI 10 KÊNH', 585 * sx, 22);
+        ctx.fillText('DOANH THU', 790 * sx, 22);
+      }
+
+      // Draw links + animated packets
+      LINKS.forEach((lk, idx) => {
+        const p0 = getPos(nodeMap[lk.from], mobile, sx, sy);
+        const p1 = getPos(nodeMap[lk.to], mobile, sx, sy);
+        const mx = (p0.x + p1.x) / 2, my = (p0.y + p1.y) / 2;
+        let cp = { x: mx, y: my + (idx % 2 === 0 ? -16 : 16) };
+        if (lk.from === 'money' && lk.to === 'growth') {
+          cp = mobile ? { x: cw - 12, y: ch * 0.5 } : { x: cw * 0.5, y: ch - 8 };
+        } else if (lk.from === 'chief' && lk.to === 'director') {
+          cp = mobile ? { x: mx, y: my - 26 } : { x: mx - 34, y: my };
+        } else if (lk.from === 'director' && lk.to === 'chief') {
+          cp = mobile ? { x: mx, y: my + 26 } : { x: mx + 34, y: my };
+        }
+
+        const active = lk.phase === 'all' || lk.phase === phase.key;
+        ctx.save();
+        ctx.beginPath();
+        ctx.moveTo(p0.x, p0.y);
+        ctx.quadraticCurveTo(cp.x, cp.y, p1.x, p1.y);
+        ctx.strokeStyle = lk.color;
+        ctx.globalAlpha = active ? 0.68 : 0.18;
+        ctx.lineWidth = active ? 2.4 : 1.2;
+        if (lk.from === 'money') ctx.setLineDash([5, 5]);
+        ctx.stroke();
+        ctx.restore();
+
+        const nP = active ? 2 : 1;
+        for (let k = 0; k < nP; k++) {
+          const u = (animT * (active ? 0.28 : 0.11) + idx * 0.19 + k * 0.5) % 1;
+          const pt = quad(p0, cp, p1, u);
+          ctx.save();
+          ctx.beginPath();
+          ctx.arc(pt.x, pt.y, active ? 4.3 : 2.5, 0, Math.PI * 2);
+          ctx.fillStyle = lk.color;
+          ctx.globalAlpha = active ? 0.96 : 0.35;
+          ctx.fill();
+          if (active) {
+            ctx.beginPath();
+            ctx.arc(pt.x, pt.y, 8.5, 0, Math.PI * 2);
+            ctx.fillStyle = lk.color;
+            ctx.globalAlpha = 0.22;
+            ctx.fill();
+          }
+          ctx.restore();
+        }
+      });
+
+      // Draw Agent Nodes
+      NODES.forEach((n, idx) => {
+        const p = getPos(n, mobile, sx, sy);
+        const r = mobile ? n.r * 0.88 : n.r;
+        const isSel = selectedId === n.id;
+        const pulse = 0.5 + 0.5 * Math.sin(animT * 3.2 + idx);
+
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, r + 5 + pulse * 4, 0, Math.PI * 2);
+        ctx.strokeStyle = n.color;
+        ctx.globalAlpha = isSel ? 0.6 : 0.22;
+        ctx.lineWidth = isSel ? 2.5 : 1.5;
+        ctx.stroke();
+
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, r, 0, Math.PI * 2);
+        ctx.fillStyle = '#11192c';
+        ctx.fill();
+        ctx.lineWidth = isSel ? 3 : 2;
+        ctx.strokeStyle = n.color;
+        ctx.stroke();
+
+        ctx.beginPath();
+        ctx.arc(p.x, p.y, r - 3, 0, Math.PI * 2);
+        ctx.fillStyle = n.color;
+        ctx.globalAlpha = isSel ? 0.24 : 0.12;
+        ctx.fill();
+        ctx.restore();
+
+        ctx.save();
+        ctx.textAlign = 'center';
+        ctx.fillStyle = '#f8fafc';
+        ctx.font = '700 12px -apple-system, BlinkMacSystemFont, sans-serif';
+        ctx.fillText(n.label, p.x, p.y + 4);
+        ctx.fillStyle = '#94a3b8';
+        ctx.font = '500 12px -apple-system, BlinkMacSystemFont, sans-serif';
+        ctx.fillText(n.sub, p.x, p.y + r + 15);
+        ctx.restore();
+      });
+    }
+
+    function updateInfo(id) {
+      const n = nodeMap[id] || nodeMap.chief;
+      infoTitle.textContent = n.title;
+      infoStat.textContent = n.stat;
+      infoDesc.textContent = n.desc;
+    }
+
+    function updateClockUI() {
+      clockTxt.textContent = fmtTime(minutesOfDay);
+      phaseTxt.textContent = getPhase(minutesOfDay).text;
+      timeSlider.value = Math.round(minutesOfDay);
+    }
+
+    canvas.addEventListener('click', (e) => {
+      const rect = canvas.getBoundingClientRect();
+      const cw = Math.max(300, Math.floor(rect.width));
+      const mobile = cw < 580;
+      const LW = mobile ? 410 : 900, LH = mobile ? 530 : 340;
+      const ch = mobile ? Math.round(cw * (LH / LW)) : 340;
+      const sx = cw / LW, sy = ch / LH;
+      const mx = e.clientX - rect.left, my = e.clientY - rect.top;
+      for (const n of NODES) {
+        const p = getPos(n, mobile, sx, sy);
+        if (Math.hypot(mx - p.x, my - p.y) <= n.r + 12) {
+          selectedId = n.id;
+          updateInfo(n.id);
+          draw();
+          break;
+        }
+      }
+    });
+
+    toggleBtn.addEventListener('click', () => {
+      playing = !playing;
+      toggleBtn.textContent = playing ? 'Tạm dừng' : 'Chạy tiếp';
+    });
+
+    timeSlider.addEventListener('input', () => {
+      manualScrub = true;
+      minutesOfDay = Number(timeSlider.value);
+      updateClockUI();
+      draw();
+    });
+
+    window.addEventListener('resize', draw);
+
+    let lastTs = performance.now();
+    function loop(ts) {
+      const dt = Math.min(0.05, (ts - lastTs) / 1000);
+      lastTs = ts;
+      if (playing) {
+        animT += dt;
+        if (!manualScrub) {
+          minutesOfDay += dt * 16;
+          if (minutesOfDay > 1350) minutesOfDay = 420;
+          updateClockUI();
+        }
+      }
+      if (document.getElementById('tab-anim').classList.contains('active')) draw();
+      requestAnimationFrame(loop);
+    }
+
+    updateClockUI();
+    updateInfo('chief');
+    loadData();
+    requestAnimationFrame(loop);
+  </script>
+</body>
+</html>
