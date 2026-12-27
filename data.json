@@ -1,5 +1,5 @@
 {
-  "updated_at": "27/12/2026 · 13:24 GMT+7",
+  "updated_at": "27/12/2026 · 14:29 GMT+7",
   "report_date": "2026-12-27",
   "kpis": {
     "total_views_48h": 1270,
@@ -55,7 +55,7 @@
       "delta": "4/4 video SELL sạch bìa!",
       "buffer": "15/01/2027 (19d)",
       "status": "hot",
-      "detail": "SELL04 vừa lên sóng 12:00 đạt 30 view & 2 tim; SELL03 đã thay bản mới sạch 0 lỗi (29/12). Cần gắn link t.me/physicraftvn ở Bio trên app!"
+      "detail": "SELL04 vừa lên sóng 12:00 đạt 30 view & 2 tim; SELL03 đã thay bản mới sạch 0 lỗi (29/12); Bio đã gắn t.me/physicraftvn live!"
     },
     {
       "name": "Threads @nguyenchicuong1359",
@@ -133,8 +133,8 @@
     { "time": "21:00", "channel": "Báo Cáo Tự Động", "task": "Agent quét 10 kênh → cập nhật Web App này & bắn báo cáo về Telegram!" }
   ],
   "reminders": [
-    "Trên App điện thoại (15 giây): Gắn link https://t.me/physicraftvn vào ô Trang web ở Bio TikTok @physicraftvn (để người xem SELL01–04 bấm mua được ngay!).",
     "Tối nay 27/12 · 21:00: Báo cáo Tự động 10 kênh lần đầu chạy — kiểm tra Click Shopee (sau 15:30) & A/B Test Threads (17:30) / FB #2 PAR01 (20:30)!",
+    "Tùy chọn trên App TikTok (10 giây): Nếu muốn link t.me/physicraftvn bấm được 1 chạm, dán thêm vào ô Trang web ở Sửa hồ sơ (bản Web đã gắn sẵn chữ t.me/physicraftvn vào Bio).",
     "29/12 · 20:00: Chuyển FB #1 đăng LIVE Reels #3 + Thẻ Shopee Tab Đèn 1 (Rạng Đông 267k) & kiểm tra duyệt thanh toán/thuế Shopee.",
     "31/12 · 20:00: Đăng LIVE Reels #4 + Thẻ Shopee Tab Casio 1 (909k) đón Flash Sale 0h ngày 01/01/2027; mở khóa Shopee trên FB #2 ngày 01/01."
   ]
