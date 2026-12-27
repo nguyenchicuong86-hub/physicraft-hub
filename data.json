@@ -1,108 +1,109 @@
 {
-  "updated_at": "27/12/2026 · 19:52 GMT+7",
+  "updated_at": "27/12/2026 · 21:01 GMT+7 (Chưa quét live Hub)",
   "report_date": "2026-12-27",
   "kpis": {
     "total_views_48h": 1270,
-    "views_delta": "+1.045 so với 25/12",
+    "views_delta": "Giữ mốc xác thực 19:52 (chưa đọc live 21:00 do lỗi Hub)",
     "active_channels": 10,
-    "buffer_range": "13 – 29 ngày (HSG tới 09/01)",
+    "buffer_range": "YT/TT 13–28d · Threads 5d · FB 4d",
     "shopee_clicks": 0,
     "shopee_orders": 0,
-    "shopee_note": "Cập nhật Click đầu tiên sau 15:30 hôm nay",
-    "ab_status": "Bắt đầu đo tối 27/12 (Threads 17:30 · FB#2 20:30)"
+    "shopee_note": "Chưa quét được click_report lúc 21:00 (cần mở Hub)",
+    "ab_status": "Threads 17:30 & FB#2 PAR01 20:30 đã lịch; chờ đọc live trên Hub"
   },
   "history": [
     { "date": "24/12", "views": 90, "note": "Khởi chạy Tập #1" },
     { "date": "25/12", "views": 146, "note": "Reels #1 FB#1 lên sóng" },
-    { "date": "26/12", "views": 1270, "note": "YT VN +721v · Lab +193v · TT +105v" }
+    { "date": "26/12", "views": 1270, "note": "YT VN +721v · Lab +193v · TT +105v" },
+    { "date": "27/12", "views": 1270, "note": "Mốc xác thực 19:52 (chưa đọc live 21:00 do phiên nền ngoài Hub)" }
   ],
   "channels": [
     {
       "name": "YouTube @PhysiCraftVN",
       "platform": "YouTube VI",
       "followers": "13 sub",
-      "views": "726 view (48h)",
-      "delta": "Tập #2 vọt 721 view!",
-      "buffer": "24/01/2027 (29d)",
+      "views": "726 view (mốc 19:52)",
+      "delta": "Tập #2 đạt 721v · 0 cmt chờ (19:29)",
+      "buffer": "24/01/2027 (28d)",
       "status": "hot",
-      "detail": "12 Shorts + 2 Long đã lên lịch (đủ Thumbnail); EP13 + LONG03 Quang học đã xong!"
+      "detail": "12 Shorts + 2 Long đã lên lịch tới 15/01; EP13 + LONG03 Quang học sẵn trên đĩa tới 24/01."
     },
     {
       "name": "YouTube @PhysiCraftLab",
       "platform": "YouTube EN (USD)",
       "followers": "0 sub",
-      "views": "197 view (48h)",
-      "delta": "Bật 3/3 bậc + 2/2 Thumbnail!",
-      "buffer": "24/01/2027 (29d)",
+      "views": "197 view (mốc 19:52)",
+      "delta": "Đủ 3/3 bậc · 0 cmt chờ (19:29)",
+      "buffer": "24/01/2027 (28d)",
       "status": "hot",
-      "detail": "Đã bật xanh đủ 3/3 bậc tính năng & lưu trọn vẹn 2/2 Thumbnail EN LONG01/02; EP13 + LONG03 Quang học sẵn sàng!"
+      "detail": "Đã bật 3/3 bậc & gắn 2/2 Thumbnail Long; EP13 + LONG03 Quang học sẵn sàng tới 24/01."
     },
     {
       "name": "Facebook #1 Nguyễn Chí Cường",
       "platform": "Facebook Creator",
       "followers": "1.342 fl",
       "views": "160 view Reels #1",
-      "delta": "Reels #2 + Thẻ Shopee LIVE!",
-      "buffer": "Level 4: 82%",
+      "delta": "Reels #2 + Thẻ Shopee LIVE",
+      "buffer": "31/12/2026 (4d · Cảnh báo)",
       "status": "hot",
-      "detail": "Reels #2 gắn thẻ STEM 109k đã xác nhận Đủ điều kiện nhận hoa hồng!"
+      "detail": "Reels #2 thẻ STEM 109k LIVE. Cần đăng LIVE Reels #3 (29/12 Đèn 267k) & #4 (31/12 Casio 909k) và lên lịch tuần sau."
     },
     {
       "name": "TikTok @physicraftvn",
       "platform": "TikTok + Shop Creator",
       "followers": "1.107 fl",
-      "views": "4/4 SELL bản sạch Bio!",
-      "delta": "Đã bỏ mũi tên ảo + CTA Thả tim!",
+      "views": "SELL04 LIVE 19:47",
+      "delta": "0 cmt chờ (19:29) · Đệm 19d",
       "buffer": "15/01/2027 (19d)",
       "status": "hot",
-      "detail": "Đã thay sạch 4/4 video SELL01–04 chuẩn TikTok Bio (SELL04 mới LIVE 19:47; SELL01/03/02 lên lịch 28–30/12 · 12:00) + ghim đủ 4 link Shopee Mall trên t.me/physicraftvn!"
+      "detail": "12 clip Vật lí tới 15/01 + SELL04 LIVE + SELL01/03/02 lịch 28–30/12. Chờ soi view 24h đầu của SELL04 trên Hub."
     },
     {
       "name": "Threads @nguyenchicuong1359",
       "platform": "Threads PC Autopilot",
       "followers": "0 fl",
-      "views": "65 view (2 bài đầu)",
-      "delta": "0 fl vẫn kéo người lạ!",
-      "buffer": "01/01/2027 (16 bài)",
+      "views": "65 view (2 bài 26/12)",
+      "delta": "Cần gia hạn đệm < 7d!",
+      "buffer": "01/01/2027 (5d · Cảnh báo)",
       "status": "good",
-      "detail": "12 bài Vật lí/Shopee + 4 bài Test Triết lí dạy con (17:30) + Link t.me/physicraftvn."
+      "detail": "16 bài khóa tới 01/01 (gồm A/B Test Triết lí 17:30 hôm nay). Cần duyệt lô Tuần 2 (02–08/01) trước 31/12."
     },
     {
       "name": "YouTube @PhysiCraftHSG",
       "platform": "YouTube HSG Phú Thọ",
       "followers": "0 sub",
-      "views": "18 view (48h)",
-      "delta": "EP09 xong 100% PASS 6 lớp!",
+      "views": "18 view (mốc 19:52)",
+      "delta": "Tập #3 Phú Thọ mai 19:30",
       "buffer": "09/01/2027 (13d)",
       "status": "good",
-      "detail": "Tập #3–#8 đã lên lịch đủ Thumbnail + Tele; EP09 (Đề 01 Câu 4 Điện 3,5đ) đã xuất MP4 sẵn hàng chờ 09/01!"
+      "detail": "Tập #3–#8 lịch tới 07/01; EP09 sẵn sàng cho 09/01. Cần dựng EP10 trước 02/01/2027."
     },
     {
       "name": "Facebook #2 Nguyen Cuong",
       "platform": "FB Test Triết lí dạy con",
       "followers": "1.498 fl",
-      "views": "0 (đang phá băng)",
-      "delta": "Khóa 3 Reels PAR01–03!",
-      "buffer": "31/12/2026",
+      "views": "Chưa đọc live PAR01",
+      "delta": "PAR01 lịch 20:30 tối 27/12",
+      "buffer": "31/12/2026 (4d · Làm ấm)",
       "status": "test",
-      "detail": "70,1% phụ huynh 25–44t; Reels PAR01 lên sóng 20:30 tối nay 27/12!"
+      "detail": "70,1% phụ huynh 25–44t; khóa 3 Reels PAR01–03 tới 31/12. Mở khóa Shopee ngách Gia dụng ngày 01/01/2027."
     },
     {
       "name": "Shopee Affiliate",
       "platform": "Affiliate Hub",
       "followers": "4 kênh đã nối",
-      "views": "0 click (chờ 15:30)",
-      "delta": "10 ngách + 4 link chốt",
+      "views": "0 click xác thực (19:52)",
+      "delta": "Chưa đọc live 21:00 trên Hub",
       "buffer": "Thanh toán chờ duyệt",
       "status": "ok",
-      "detail": "4 link đã duyệt: STEM 109k · Đèn 267k · Ổ cắm 82k · Casio 909k."
+      "detail": "Chưa ghi nhận Winning Product (4 SKU đều ở mốc 0 click 19:52). Cần mở Hub kiểm tra click_report & payment_setting."
     },
     {
       "name": "Telegram @physicraftvn",
       "platform": "Phễu PDF & Deal",
       "followers": "Mới mở 26/12",
-      "views": "Đã ghim bài chào",
-      "delta": "Đã gắn vào YT HSG + Threads",
+      "views": "Đã ghim 4 link Mall",
+      "delta": "Gắn vào YT HSG + Threads + TikTok",
       "buffer": "Hoạt động 24/7",
       "status": "good",
       "detail": "Kênh công khai t.me/physicraftvn gom phụ huynh & học sinh Phú Thọ."
@@ -120,22 +121,22 @@
   ],
   "ab_test": {
     "title": "A/B Test: Vật lí / Đồ học tập vs Triết lí uốn nắn con tuổi mới lớn",
-    "physics_avg": "Threads: 32,5 view/bài (2 bài đầu) · FB #1: 160 view",
-    "parenting_avg": "Lên sóng thử nghiệm từ 17:30 (Threads) & 20:30 (FB #2 PAR01) tối nay 27/12!",
-    "verdict": "Đang thu thập dữ liệu ngày 1 — đối chiếu tự động lúc 21:00 hằng ngày."
+    "physics_avg": "Threads: 32,5 view/bài (2 bài 26/12) · FB #1: 160 view Reels #1",
+    "parenting_avg": "Threads (17:30) & FB #2 PAR01 (20:30) lên sóng 27/12 — chưa đọc được số live vì phiên nền ngoài Hub",
+    "verdict": "Chưa đủ dữ liệu live ngày 27/12 để phân thắng bại — kiểm tra bù trên Hub ngày 28/12."
   },
   "today_schedule": [
-    { "time": "11:45", "channel": "Threads + FB #2", "task": "Threads #3 (Bộ STEM 109k + reply Shopee) & FB #2 Bài làm ấm #2" },
-    { "time": "12:00", "channel": "TikTok @physicraftvn", "task": "Video bán hàng Faceless SELL04 (Bộ thí nghiệm STEAM 109k)" },
-    { "time": "15:30", "channel": "Shopee Affiliate", "task": "Cập nhật báo cáo Click đầu tiên từ bài 26/12 (Casio + Reels STEM)" },
-    { "time": "17:30", "channel": "Threads A/B Test", "task": "Bài Test #1 Triết lí dạy con: Con lớp 7–8 cãi lời (0% link)" },
-    { "time": "20:30", "channel": "Facebook #2", "task": "Reels PAR01: Con tuổi dậy thì cãi lời — 3 bước mở lòng (0% link)" },
-    { "time": "21:00", "channel": "Báo Cáo Tự Động", "task": "Agent quét 10 kênh → cập nhật Web App này & bắn báo cáo về Telegram!" }
+    { "time": "Sáng 28/12", "channel": "Kiểm tra trên Hub", "task": "Soi bù Payment/Thuế Shopee, Click đầu tiên, A/B Test (Threads 17:30 & FB#2 PAR01) và view SELL04" },
+    { "time": "11:45", "channel": "Threads", "task": "Bài Vật lí Đèn học chống cận Rạng Đông 267k + link Shopee ở reply đầu" },
+    { "time": "12:00", "channel": "TikTok @physicraftvn", "task": "SELL01 (Đèn Rạng Đông 267k — tùy chọn gắn giỏ vàng 30s trên app từ file Bot)" },
+    { "time": "17:30", "channel": "Threads A/B Test", "task": "Bài Test #2 Triết lí dạy con tuổi mới lớn (0% link)" },
+    { "time": "19:30", "channel": "YT HSG + VN + TikTok", "task": "HSG Tập #3 Phú Thọ (Nhiệt học 26 bình) + Shorts #3 Sóng con lắc (ghim CTA + Playlist)" },
+    { "time": "20:00", "channel": "YouTube @PhysiCraftLab", "task": "Shorts #3 Pendulum Wave (EN) + ghim bình luận CTA/Playlist" }
   ],
   "reminders": [
-    "Tối nay 27/12 · 21:00: Báo cáo Tự động 10 kênh lần đầu chạy — kiểm tra Click Shopee (sau 15:30) & A/B Test Threads (17:30) / FB #2 PAR01 (20:30)!",
-    "Tùy chọn trên App TikTok (10 giây): Nếu muốn link t.me/physicraftvn bấm được 1 chạm, dán thêm vào ô Trang web ở Sửa hồ sơ (bản Web đã gắn sẵn chữ t.me/physicraftvn vào Bio).",
-    "29/12 · 20:00: Chuyển FB #1 đăng LIVE Reels #3 + Thẻ Shopee Tab Đèn 1 (Rạng Đông 267k) & kiểm tra duyệt thanh toán/thuế Shopee.",
-    "31/12 · 20:00: Đăng LIVE Reels #4 + Thẻ Shopee Tab Casio 1 (909k) đón Flash Sale 0h ngày 01/01/2027; mở khóa Shopee trên FB #2 ngày 01/01."
+    "Cảnh báo đệm < 7 ngày: Threads (còn 5d tới 01/01) & FB #1/#2 (còn 4d tới 31/12) — cần duyệt lô Tuần 2 trước 30–31/12.",
+    "Sáng/Trưa 28/12 (Mở trên cửa sổ Hub): Soi bù Payment & Thuế Shopee, Click Report và kết quả ngày 1 A/B Test (Threads 17:30 & FB #2 PAR01).",
+    "28/12 · 19:30: HSG Tập #3 Phú Thọ & Shorts #3 lên sóng — ghim ngay bình luận CTA (Like/Đăng ký/Bình luận) + link Playlist + t.me/physicraftvn.",
+    "29/12 · 20:00: Chuyển FB #1 đăng LIVE Reels #3 + Thẻ Shopee Tab Đèn 1 (Rạng Đông 267k); 31/12 · 20:00 đăng LIVE Reels #4 + Casio 909k."
   ]
 }
