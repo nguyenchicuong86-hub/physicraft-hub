@@ -1,11 +1,11 @@
 {
-  "updated_at": "27/12/2026 · 09:46 GMT+7",
+  "updated_at": "27/12/2026 · 10:25 GMT+7",
   "report_date": "2026-12-27",
   "kpis": {
     "total_views_48h": 1270,
     "views_delta": "+1.045 so với 25/12",
     "active_channels": 10,
-    "buffer_range": "13 – 29 ngày",
+    "buffer_range": "13 – 29 ngày (HSG tới 09/01)",
     "shopee_clicks": 0,
     "shopee_orders": 0,
     "shopee_note": "Cập nhật Click đầu tiên sau 15:30 hôm nay",
@@ -72,10 +72,10 @@
       "platform": "YouTube HSG Phú Thọ",
       "followers": "0 sub",
       "views": "18 view (48h)",
-      "delta": "6/6 Thumbnail + Link Tele",
-      "buffer": "07/01/2027 (11d)",
-      "status": "ok",
-      "detail": "Tập #3–#8 Phú Thọ đã gắn đủ 6 Thumbnail & link Telegram trong mô tả."
+      "delta": "EP09 xong 100% PASS 6 lớp!",
+      "buffer": "09/01/2027 (13d)",
+      "status": "good",
+      "detail": "Tập #3–#8 đã lên lịch đủ Thumbnail + Tele; EP09 (Đề 01 Câu 4 Điện 3,5đ) đã xuất MP4 sẵn hàng chờ 09/01!"
     },
     {
       "name": "Facebook #2 Nguyen Cuong",
@@ -133,9 +133,9 @@
     { "time": "21:00", "channel": "Báo Cáo Tự Động", "task": "Agent quét 10 kênh → cập nhật Web App này & bắn báo cáo về Telegram!" }
   ],
   "reminders": [
-    "28/12: Kiểm tra lại ảnh xem trước video SELL03 trên TikTok Studio trước khi phát 29/12 · 12:00.",
+    "27/12: Kéo xong mảnh ghép TikTok Studio để nạp thay thế SELL03 mới dựng sạch (0 lỗi) vào lịch 29/12 · 12:00 & xóa bản lỗi cũ.",
     "29/12 · 20:00: Chuyển FB #1 đăng LIVE Reels #3 + Thẻ Shopee Tab Đèn 1 (Rạng Đông 267k) & kiểm tra duyệt thanh toán Shopee.",
     "31/12 · 20:00: Đăng LIVE Reels #4 + Thẻ Shopee Tab Casio 1 (909k) đón Flash Sale 0h ngày 01/01/2027.",
-    "Trước 02/01/2027: Xác minh SĐT dưới đúng kênh @PhysiCraftLab để gắn 2 ảnh Thumbnail EN LONG01/02 & dựng Tập #9–#10 HSG Phú Thọ."
+    "Trước 02/01/2027: Xác minh SĐT dưới đúng kênh @PhysiCraftLab để gắn 2 ảnh Thumbnail EN LONG01/02; lên lịch EP09 (09/01) & dựng Tập #10 HSG Phú Thọ (Câu 1 Cơ học 3,5đ)."
   ]
 }
