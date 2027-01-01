@@ -1,15 +1,15 @@
 {
-  "updated_at": "01/01/2027 · 11:48 GMT+7 (LIVE 01/01: HSG Shorts NỔ 633v · Threads VƯỢT 1.023v · Lab #4 1,2K!)",
+  "updated_at": "01/01/2027 · 21:01 GMT+7 (LIVE 11:48: 5.420v + Sẵn gói An Tết 2027)",
   "report_date": "2027-01-01",
   "kpis": {
     "total_views_48h": 5420,
-    "views_delta": "BÙNG NỔ +59% (3.400 → 5.420v)! HSG Shorts 633v/18h · Threads 1.023v · Lab #4 1,2K · VN 2 clip 1K!",
+    "views_delta": "BÙNG NỔ +59,4% (3.400 → 5.420v)! HSG_S01 633v · Threads 1.023v · Lab #4 1,2K · VN 2 clip 1K!",
     "active_channels": 11,
-    "buffer_range": "11/11 kênh XANH 7–24 ngày! (HSG 11d · TikTok #2 11d · FB #2 ĐÃ NỐI SHOPEE!)",
+    "buffer_range": "8 kênh 8–23d · Threads & FB#1 7d · FB#2 6d (Cảnh báo)",
     "shopee_clicks": 2,
     "shopee_orders": 0,
-    "shopee_note": "2 Click FB (23–30/12) · CẢ 2 thẻ Đèn 267k & Casio 909k ĐÃ XANH LIVE FB#1 · Chờ 15:30 đổ click 31/12",
-    "ab_status": "HSG Shorts #1 nổ 633v (gấp 12,6x tổng 5 video dài!) · Threads vượt 1.023v (816 người lạ) · TikTok #2 cần làm ấm phá 0-view!"
+    "shopee_note": "2 Click FB (23–30/12) · Đèn 267k & Casio 909k XANH + FB#2 ĐÃ NỐI SHOPEE · Chờ soi Hub",
+    "ab_status": "HSG_S01 nổ 633v (gấp 12,6x video dài!) · Threads 1.023v (816 người lạ) · TikTok #2 cần phá 0-view!"
   },
   "history": [
     { "date": "24/12", "views": 90, "note": "Khởi chạy Tập #1" },
@@ -19,7 +19,7 @@
     { "date": "28/12", "views": 1950, "note": "YT EN 532v (+170%) · Threads 236v · +1 Click FB (mốc 16:08)" },
     { "date": "30/12", "views": 3400, "note": "LIVE 22:13: YT VN 1.835v/48h (NY2027 742v, #3 1K!) · Lab #4 533v · Threads 629v · FB#1 Đèn 147v XANH thẻ!" },
     { "date": "31/12", "views": 3400, "note": "Mốc 15:38: Lab 1.351v (+1 sub US) · 4 HSG Shorts · @cuongsangtao.vn 7/7 tập" },
-    { "date": "01/01", "views": 5420, "note": "LIVE 11:48: HSG_S01 NỔ 633v/18h! Threads VƯỢT 1.023v! Lab #4 1,2K! VN 2 clip 1K! FB#1 Casio & Đèn XANH thẻ!" }
+    { "date": "01/01", "views": 5420, "note": "LIVE 11:48: HSG_S01 633v! Threads 1.023v! Lab #4 1,2K! VN 2 clip 1K! Sẵn 2 video An Tết 2027 (chưa quét live 21:00 Hub)" }
   ],
   "channels": [
     {
@@ -27,30 +27,30 @@
       "platform": "YouTube VI",
       "followers": "13 sub",
       "views": "~3.227 tổng (2 clip 1K! · LIVE 01/01)",
-      "delta": "NY2027 giọng nam VƯỢT 1.000v cùng #3 (1K)!",
-      "buffer": "24/01/2027 (24d)",
+      "delta": "NY2027 giọng nam & #3 cùng chạm 1K! Mai công chiếu LONG01!",
+      "buffer": "24/01/2027 (23d)",
       "status": "hot",
-      "detail": "BÙNG NỔ! NY2027_VI (giọng nam + CTA) chạm 1K view, #3 đạt 1K, #2 797v, #4 422v; EP13 + LONG03 sẵn tới 24/01."
+      "detail": "NY2027_VI (giọng nam + CTA) chạm 1K, #3 1K, #2 797v, #4 422v; 02/01 19:30 công chiếu LONG01; EP13 + LONG03 sẵn tới 24/01."
     },
     {
       "name": "YouTube @PhysiCraftLab",
       "platform": "YouTube EN (USD · US)",
       "followers": "1 sub",
       "views": "~1.862 tổng · #4 Pi VƯỢT 1,2K! (LIVE 01/01)",
-      "delta": "Sáng mai 02/01 (04:30) nổ phát đầu giờ Mỹ #5!",
-      "buffer": "24/01/2027 (24d)",
+      "delta": "04:30 sáng mai 02/01 nổ giờ Mỹ #5 + LONG01!",
+      "buffer": "24/01/2027 (23d)",
       "status": "hot",
-      "detail": "#4 Pi vọt 1,2K view (+1 sub)! #2 đạt 528v, NY2027 38v. 04:30 sáng mai 02/01 nổ Shorts #5 khung giờ vàng Mỹ (16:30 EST) + LONG01!"
+      "detail": "#4 Pi vọt 1,2K (+1 sub)! #2 528v, NY2027 38v. 04:30 sáng mai 02/01 lên #5 khung giờ vàng Mỹ (16:30 EST) + LONG01."
     },
     {
       "name": "Facebook #1 Nguyễn Chí Cường",
       "platform": "Facebook Creator",
       "followers": "1.342 fl",
       "views": "#3 Đèn 161v · #4 Casio 44v (LIVE 01/01)",
-      "delta": "CẢ 2 THẺ ĐÈN 267k & CASIO 909k ĐÃ HIỆN XANH!",
-      "buffer": "08/01/2027 (8d · An toàn)",
+      "delta": "CẢ 2 THẺ ĐÈN & CASIO ĐÃ XANH! Sẵn clip Tết quay thật!",
+      "buffer": "08/01/2027 (7d · Sát ngưỡng)",
       "status": "hot",
-      "detail": "Cả 2 Reels Sale 1.1 (#3 Đèn 161v & #4 Casio 44v) đều hiện thẻ Shopee XANH công khai! 3 Reels sạch khóa tới 08/01."
+      "detail": "#3 Đèn 161v & #4 Casio 44v đều hiện thẻ Shopee XANH! Đã dựng thêm AnTet_TinhLangNghiaXom (0% link); lên lịch sau 08/01!"
     },
     {
       "name": "TikTok #1 @physicraftvn",
@@ -58,90 +58,89 @@
       "followers": "1.107 fl · 593 like",
       "views": "NY2027 132v · Đèn 111v · SELL05 50v (LIVE)",
       "delta": "NHỊP GIỎ 3:1 HỒI REACH 5,5× (9v → 50v)!",
-      "buffer": "15/01/2027 (15d)",
+      "buffer": "15/01/2027 (14d)",
       "status": "hot",
-      "detail": "NY2027 đạt 132v (#1 gần đây), Đèn 111v, SELL05 Sunhouse có giỏ vàng đạt 50v (gấp 5,5x đợt trước!)."
+      "detail": "NY2027 132v, Đèn 111v, SELL05 Sunhouse Giỏ vàng 50v (5,5x đợt trước); kế tiếp SELL07 (03/01), SELL03 (06/01), SELL02 (09/01)."
     },
     {
       "name": "TikTok #2 @cuongsangtao.vn",
       "platform": "TikTok Tâm lí & Kinh doanh",
       "followers": "0 fl (Mới mở 30/12)",
-      "views": "CST01 đang 0v (Sandbox kênh mới!) · Đủ 14/14 tập",
-      "delta": "CẦN LƯỚT & TƯƠNG TÁC TAY 5-10P PHÁ 0-VIEW!",
-      "buffer": "13/01/2027 (11d Studio / 13d đĩa)",
+      "views": "CST01 đang 0v (Sandbox!) · Đủ 14/14 tập + Clip Tết",
+      "delta": "Thoát cảnh báo đệm (10d Studio / 12d đĩa)!",
+      "buffer": "13/01/2027 (10d Studio / 12d đĩa)",
       "status": "test",
-      "detail": "Khóa 12 tập tới 11/01 + sẵn CST12–13! Do kênh mới tinh 0 Following + đăng hàng loạt trên PC nên CST01 kẹt 0v → cần lướt FYP & follow 5-10 kênh thật!"
+      "detail": "Khóa 12 tập tới 11/01 + sẵn CST12–13 & AnTet_TinhLangNghiaXom (quay thật phá 0v)! Cần lướt FYP + follow 5–10 kênh thật trên Hub!"
     },
     {
       "name": "Threads @nguyenchicuong1359",
       "platform": "Threads PC Autopilot",
       "followers": "0 fl",
       "views": "1.023 view (816 người lạ · LIVE 01/01)",
-      "delta": "VƯỢT MỐC 1.000 VIEW (+62% sau 1 ngày)!",
-      "buffer": "08/01/2027 (8d)",
+      "delta": "VƯỢT MỐC 1.000 VIEW (+62,6%)!",
+      "buffer": "08/01/2027 (7d · Sát ngưỡng)",
       "status": "hot",
-      "detail": "Pin Li-ion 314v (#1), Ống hút 192v (#2), NY2027 88v, Triết lí 56v! Khóa 25/25 lịch tới 08/01; sẵn 11 video 2D TH01–11."
+      "detail": "Pin Li-ion 314v (#1), Ống hút 192v (#2), NY2027 88v, Triết lí 56v! Sẵn 11 video 2D TH01–11; soạn lịch Tuần 3 (09–15/01) từ 02/01!"
     },
     {
       "name": "YouTube @PhysiCraftHSG",
       "platform": "YouTube HSG Toàn Quốc",
       "followers": "0 sub",
       "views": "HSG_S01 NỔ 633v/18h! (683v tổng · LIVE 01/01)",
-      "delta": "PHỄU SHORTS THẮNG ĐẬM GẤP 12,6× VIDEO DÀI!",
-      "buffer": "11/01/2027 (11d · An toàn)",
+      "delta": "PHỄU SHORTS THẮNG ĐẬM 12,6× · Đệm tăng lên 10d!",
+      "buffer": "11/01/2027 (10d · An toàn)",
       "status": "hot",
-      "detail": "HSG_S01 (Bẫy Câu 1) nổ 633v sau 18h (gấp 12,6x tổng 5 video dài 50v)! HSG_S02 lên 12:00 trưa nay; EP09 & EP10 khóa tới 11/01."
+      "detail": "HSG_S01 633v/18h; đã đẩy EP09 (09/01) & EP10 TP.HCM (11/01) lên Studio (chỉ còn gắn nốt 2 ảnh Thumbnail trên Hub)!"
     },
     {
       "name": "Facebook #2 Nguyen Cuong",
       "platform": "FB Reels Điện Ảnh AI Phụ Huynh",
-      "followers": "1.500 fl (+5 mới)",
-      "views": "806 view/30d (+1.819%! · 55% người lạ)",
-      "delta": "SHOPEE ĐÃ NỐI! Tối nay 20:00 LIVE FB2_CIN01!",
-      "buffer": "07/01/2027 (7d · An toàn)",
+      "followers": "1.500 fl (+2 mới)",
+      "views": "806 view/30d (+1.819% · 55% người lạ)",
+      "delta": "ĐÃ NỐI SHOPEE! Đệm 6d (cần bù 05 & 08–12/01)!",
+      "buffer": "07/01/2027 (6d · Cảnh báo)",
       "status": "hot",
-      "detail": "Lột xác Bìa/Avatar/Bio + nối Shopee! Lưu ý: FB2_CIN03 vừa đăng sớm 10:17 hôm nay → xóa bản trùng lịch 05/01; 20:00 tối nay LIVE FB2_CIN01 + Sách 99,5k!"
+      "detail": "Lột xác Bìa/Avatar/Bio + nối Shopee! Ngày mai 02/01 20:00 lên AnTet_ChoConRoiDienThoai + xếp thêm 05/01 & 08–12/01 thoát < 7d!"
     },
     {
       "name": "Shopee Affiliate",
       "platform": "Affiliate Hub",
-      "followers": "4 kênh đã nối",
-      "views": "2 Click FB / 0 đơn (23–29/12)",
-      "delta": "Thẻ Đèn 267k XANH · Chờ soi click 30–31/12",
+      "followers": "5 kênh (đã nối FB #2!)",
+      "views": "2 Click FB / 0 đơn (23–30/12)",
+      "delta": "Đèn 267k & Casio 909k XANH · Chờ soi click sau 15:30",
       "buffer": "Thanh toán chờ duyệt",
       "status": "hot",
-      "detail": "STEM 109k đạt 2 Click FB; Đèn 267k đã xanh hoa hồng trên FB#1; Casio 909k & SELL05 lên 31/12; soi click_report & luật 72h ngày 01/01."
+      "detail": "STEM 109k đạt 2 Click FB; Đèn 267k & Casio 909k đã xanh trên FB#1; FB#2 mới nối Shopee! Cần mở Hub soi click_report & luật 72h."
     },
     {
       "name": "Telegram @physicraftvn & Zalo",
       "platform": "Phễu PDF · Deal · Nhật ký",
       "followers": "Đã ghim 5 PAIN + 4 Mall",
       "views": "Sẵn 5/5 video PAIN01–05 sạch",
-      "delta": "Đêm nay 31/12 bắn Deal Flash Sale 1.1",
+      "delta": "Hoạt động 24/7 + Zalo chọn lọc",
       "buffer": "Hoạt động 24/7",
       "status": "good",
-      "detail": "Kênh công khai t.me/physicraftvn sẵn sàng đón traffic Bio + bài tổng hợp Deal 1.1 trên Telegram & Zalo chọn lọc."
+      "detail": "Kênh công khai t.me/physicraftvn sẵn sàng đón traffic Bio TikTok/Threads/YouTube."
     }
   ],
   "ab_test": {
     "title": "A/B Test: Vật lí đời sống vs Triết lí uốn nắn con tuổi mới lớn",
-    "physics_avg": "Threads bứt phá: Pin Li-ion 309v (#1 Kênh!) · Ống hút 135v (#2) · FB #1: 228v (#1), 147v (#3 Đèn XANH)",
-    "parenting_avg": "Threads Triết lí: 75v & 51v ổn định · FB #2 PAR01: 51v · Đã nhân bản TikTok #2 @cuongsangtao.vn (7/7 tập)!",
-    "verdict": "Threads: Mẹo Vật lí đời sống kéo reach cực mạnh (135–309v), Triết lí giữ tệp phụ huynh đều (51–75v) → chạy song song 60/40!"
+    "physics_avg": "Threads: Pin Li-ion 314v (#1), Ống hút 192v (#2), NY2027 88v · HSG_S01 nổ 633v/18h (12,6x video dài!)",
+    "parenting_avg": "Threads Triết lí 56v · FB #2 lột xác đạt 806v/30d (+1.819%), 3 Reels AI + clip Tết dạy con sẵn 02/01!",
+    "verdict": "Shorts HSG & Vật lí đời sống kéo view bùng nổ; FB #2 chuyển hẳn sang Reels Điện Ảnh AI + quay thật dạy con!"
   },
   "today_schedule": [
-    { "time": "04:30", "channel": "YT @PhysiCraftLab (US)", "task": "Shorts #5 khung giờ vàng Mỹ (16:30 EST) + đăng Community Poll đón LONG01" },
-    { "time": "Sáng 01/01", "channel": "Kiểm tra trên Hub", "task": "Soi Shopee click_report (30–31/12: Đèn 267k, Casio 909k, SELL05), payment_setting & tổng kết 72h" },
-    { "time": "Trong ngày", "channel": "YT Studio + FB #2", "task": "Upload EP09 & EP10 (kéo HSG 7d → 11d), EP13/LONG03; kết nối Shopee FB #2 & đẩy TH01–11 Threads" },
-    { "time": "11:45", "channel": "FB #2 + Threads", "task": "FB #2 CARD01 (0% link) & Threads lịch tự động ngày đầu năm" },
-    { "time": "19:30", "channel": "YT HSG + VN + TT #1", "task": "HSG Tập #5 Phú Thọ 25–26 (Quang học) + Shorts #5 Pascal (VN & TikTok #1)" },
-    { "time": "20:00 · 01/01", "channel": "FB #2 Nguyen Cuong", "task": "Mở khóa Shopee FB #2 → Đăng LIVE Reels Điện Ảnh AI FB2_CIN01 + Thẻ Sách Giải Mã 99,5k & lên lịch FB2_CIN03 (05/01)" },
-    { "time": "20:00 · 01/01", "channel": "TikTok #2 @cuongsangtao.vn", "task": "Lên sóng Tập #2 (CST02) + chuẩn bị kịch bản Tuần 2 (CST08–CST14) giữ đệm ≥ 7 ngày" }
+    { "time": "04:30 · 02/01", "channel": "YT @PhysiCraftLab (US)", "task": "Shorts #5 khung giờ vàng Mỹ (16:30 EST) + công chiếu LONG01 + Community Poll" },
+    { "time": "Sáng 02/01", "channel": "Kiểm tra trên Hub", "task": "Soi Shopee click_report (31/12–01/01), gắn 2 Thumbnail EP09–10, đẩy EP13/LONG03 & lướt tay phá 0-view TikTok #2" },
+    { "time": "12:00 · 02/01", "channel": "YT @PhysiCraftHSG", "task": "Shorts Phễu Kép HSG_S02 (Bẫy Góc Phản Xạ Gương) trỏ Video liên quan về bài dài" },
+    { "time": "19:30 · 02/01", "channel": "YT @PhysiCraftVN + TT #1", "task": "Công chiếu Video dài LONG01 VI (gắn End Screen + ghim Poll) & TikTok #1 Vật lí" },
+    { "time": "20:00 · 02/01", "channel": "FB #1 & TikTok #2", "task": "FB #1 EP05 (0% link) + đăng AnTet_TinhLangNghiaXom · TikTok #2 lên CST03 + phá sandbox 0v" },
+    { "time": "20:00 · 02/01", "channel": "Facebook #2 Nguyen Cuong", "task": "Đăng AnTet_ChoConRoiDienThoai (0% link) + lên lịch bù 05/01 & 08–12/01 thoát cảnh báo 6 ngày!" }
   ],
   "reminders": [
-    "01/01/2027 (Mở Hub): Soi click_report 30–31/12 (luật 72h cắt lỗ/nhân bản), kết nối Shopee trên FB #2 & upload EP09–10 nâng HSG từ 7d → 11d!",
-    "Cảnh báo đệm 6 ngày (TikTok #2 @cuongsangtao.vn): Lên lịch lô Tuần 2 (CST08–CST14: 07–13/01) trước 02–03/01; chuẩn bị bài Tuần 3 Threads.",
-    "Trước 02/01/2027: Dựng Phần I + Câu 1 Cơ học DE_SO_01 ghép Full Đề 01 (20/20đ) & Cụm #4 Điện (#14–#16) giọng nam NamMinhNeural.",
-    "Mốc 07/01/2027: Tổng kết Tuần 1 @cuongsangtao.vn, Mỹ hóa @PhysiCraftLab & đơn Sale 1.1 → quyết định mở kênh YouTube Hướng dẫn AI!"
+    "Cảnh báo đệm 6 ngày (FB #2): Bù bài 05/01 & lên lịch 08–12/01 (PAR07, PAIN) ngay 02/01 · Threads & FB #1 sát ngưỡng 7d (soạn Tuần 3!).",
+    "Sáng 02/01 (Mở Hub): Soi click_report 31/12–01/01 (áp dụng luật 72h), gắn 2 Thumbnail EP09–10 HSG, đẩy EP13/LONG03 & phá 0-view TikTok #2.",
+    "02/01: Công chiếu Video dài LONG01 trên Lab & VN (đăng Community Poll + End Screen) · 03/01: TikTok SELL07 & FB #2 FB2_CIN02 + Bảng Gạt 35k.",
+    "Sản xuất trước 03–04/01: Phần I + Câu 1 DE_SO_01 (ghép Full Đề 01 20/20đ) & Cụm #4 Điện (#14–#16) · Mốc 07/01 tổng kết trình mở kênh YouTube AI!"
   ]
 }
