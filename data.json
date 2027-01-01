@@ -1,15 +1,15 @@
 {
-  "updated_at": "01/01/2027 · 10:33 GMT+7 (ĐỦ 14/14 TẬP TIKTOK #2 + FB #2 NỐI SHOPEE + KHÓA FB2_CIN03!)",
+  "updated_at": "01/01/2027 · 11:48 GMT+7 (LIVE 01/01: HSG Shorts NỔ 633v · Threads VƯỢT 1.023v · Lab #4 1,2K!)",
   "report_date": "2027-01-01",
   "kpis": {
-    "total_views_48h": 3400,
-    "views_delta": "BÙNG NỔ +74,4% (1.950 → 3.400v)! YT VN 1.835v/48h · Lab +1 sub US · Threads 629v!",
+    "total_views_48h": 5420,
+    "views_delta": "BÙNG NỔ +59% (3.400 → 5.420v)! HSG Shorts 633v/18h · Threads 1.023v · Lab #4 1,2K · VN 2 clip 1K!",
     "active_channels": 11,
     "buffer_range": "11/11 kênh XANH 7–24 ngày! (HSG 11d · TikTok #2 11d · FB #2 ĐÃ NỐI SHOPEE!)",
     "shopee_clicks": 2,
     "shopee_orders": 0,
-    "shopee_note": "2 Click FB (23–29/12) · Thẻ Đèn 267k ĐÃ XANH FB#1 · Chờ soi click 30–31/12 trên Hub",
-    "ab_status": "Threads vọt 629v (Pin Li-ion 309v · Ống hút 135v · Triết lí 75v/51v) · Mở TikTok #2 7/7 tập!"
+    "shopee_note": "2 Click FB (23–30/12) · CẢ 2 thẻ Đèn 267k & Casio 909k ĐÃ XANH LIVE FB#1 · Chờ 15:30 đổ click 31/12",
+    "ab_status": "HSG Shorts #1 nổ 633v (gấp 12,6x tổng 5 video dài!) · Threads vượt 1.023v (816 người lạ) · TikTok #2 cần làm ấm phá 0-view!"
   },
   "history": [
     { "date": "24/12", "views": 90, "note": "Khởi chạy Tập #1" },
@@ -18,88 +18,89 @@
     { "date": "27/12", "views": 1270, "note": "Mốc xác thực 19:52 (chưa đọc live 21:00 do phiên nền ngoài Hub)" },
     { "date": "28/12", "views": 1950, "note": "YT EN 532v (+170%) · Threads 236v · +1 Click FB (mốc 16:08)" },
     { "date": "30/12", "views": 3400, "note": "LIVE 22:13: YT VN 1.835v/48h (NY2027 742v, #3 1K!) · Lab #4 533v · Threads 629v · FB#1 Đèn 147v XANH thẻ!" },
-    { "date": "31/12", "views": 3400, "note": "Mốc 15:38: Lab 1.351v (+1 sub US) · 4 HSG Shorts · @cuongsangtao.vn 7/7 tập (chưa quét live 21:00 Hub)" }
+    { "date": "31/12", "views": 3400, "note": "Mốc 15:38: Lab 1.351v (+1 sub US) · 4 HSG Shorts · @cuongsangtao.vn 7/7 tập" },
+    { "date": "01/01", "views": 5420, "note": "LIVE 11:48: HSG_S01 NỔ 633v/18h! Threads VƯỢT 1.023v! Lab #4 1,2K! VN 2 clip 1K! FB#1 Casio & Đèn XANH thẻ!" }
   ],
   "channels": [
     {
       "name": "YouTube @PhysiCraftVN",
       "platform": "YouTube VI",
       "followers": "13 sub",
-      "views": "2,6K tổng · 1.835v/48h (LIVE)",
-      "delta": "#3 vượt 1.000v! NY2027 giọng nam 742v/10h!",
+      "views": "~3.227 tổng (2 clip 1K! · LIVE 01/01)",
+      "delta": "NY2027 giọng nam VƯỢT 1.000v cùng #3 (1K)!",
       "buffer": "24/01/2027 (24d)",
       "status": "hot",
-      "detail": "BÙNG NỔ! #3 đạt 1K view, NY2027_VI (giọng nam + CTA) đạt 742v/5 like sau 10h, #4 đạt 469v; EP13 + LONG03 sẵn tới 24/01."
+      "detail": "BÙNG NỔ! NY2027_VI (giọng nam + CTA) chạm 1K view, #3 đạt 1K, #2 797v, #4 422v; EP13 + LONG03 sẵn tới 24/01."
     },
     {
       "name": "YouTube @PhysiCraftLab",
       "platform": "YouTube EN (USD · US)",
-      "followers": "1 sub (+1 mới!)",
-      "views": "1.351 tổng · #4 Pi 710v!",
-      "delta": "ĐÃ ĐỔI QUỐC GIA → HOA KỲ · Giờ Mỹ 04:30!",
+      "followers": "1 sub",
+      "views": "~1.862 tổng · #4 Pi VƯỢT 1,2K! (LIVE 01/01)",
+      "delta": "Sáng mai 02/01 (04:30) nổ phát đầu giờ Mỹ #5!",
       "buffer": "24/01/2027 (24d)",
       "status": "hot",
-      "detail": "Xong Giai đoạn A: Quốc gia Hoa Kỳ + 12 từ khóa Mỹ + dời #5–#12 sang 04:30 GMT+7 (16:30 EST) + tiêu đề Shock + ghim 5/5 bình luận EN!"
+      "detail": "#4 Pi vọt 1,2K view (+1 sub)! #2 đạt 528v, NY2027 38v. 04:30 sáng mai 02/01 nổ Shorts #5 khung giờ vàng Mỹ (16:30 EST) + LONG01!"
     },
     {
       "name": "Facebook #1 Nguyễn Chí Cường",
       "platform": "Facebook Creator",
       "followers": "1.342 fl",
-      "views": "#3 Đèn 147v · #4 Casio ĐÃ LIVE!",
-      "delta": "ĐÃ LÊN SÓNG #4 CASIO 909k + COMMENT MALL!",
+      "views": "#3 Đèn 161v · #4 Casio 44v (LIVE 01/01)",
+      "delta": "CẢ 2 THẺ ĐÈN 267k & CASIO 909k ĐÃ HIỆN XANH!",
       "buffer": "08/01/2027 (8d · An toàn)",
       "status": "hot",
-      "detail": "Reels #3 (147v) ĐÃ XANH hoa hồng! Reels #4 Casio 909k ĐÃ LIVE 31/12 (ID 2436331963803915 + comment Mall) đón Sale 1.1; 3 Reels sạch khóa tới 08/01."
+      "detail": "Cả 2 Reels Sale 1.1 (#3 Đèn 161v & #4 Casio 44v) đều hiện thẻ Shopee XANH công khai! 3 Reels sạch khóa tới 08/01."
     },
     {
       "name": "TikTok #1 @physicraftvn",
       "platform": "TikTok + Shop Creator",
-      "followers": "1.107 fl",
-      "views": "80–95v (0 giỏ) · SELL05 lên 31/12",
-      "delta": "Giỏ vàng 3:1 (SELL05 → SELL07/03/02)",
+      "followers": "1.107 fl · 593 like",
+      "views": "NY2027 132v · Đèn 111v · SELL05 50v (LIVE)",
+      "delta": "NHỊP GIỎ 3:1 HỒI REACH 5,5× (9v → 50v)!",
       "buffer": "15/01/2027 (15d)",
       "status": "hot",
-      "detail": "12 clip Vật lí tới 15/01 + SELL05 Sunhouse (31/12 12:00) mở màn Giỏ vàng 3:1 + kho PAIN01–05 sẵn cho 12/01+."
+      "detail": "NY2027 đạt 132v (#1 gần đây), Đèn 111v, SELL05 Sunhouse có giỏ vàng đạt 50v (gấp 5,5x đợt trước!)."
     },
     {
       "name": "TikTok #2 @cuongsangtao.vn",
       "platform": "TikTok Tâm lí & Kinh doanh",
       "followers": "0 fl (Mới mở 30/12)",
-      "views": "ĐỦ 14/14 TẬP! (12 tập đã lên lịch tới 11/01)",
-      "delta": "HOÀN TẤT CST12 & CST13 (12–13/01) SẴN ĐĨA!",
+      "views": "CST01 đang 0v (Sandbox kênh mới!) · Đủ 14/14 tập",
+      "delta": "CẦN LƯỚT & TƯƠNG TÁC TAY 5-10P PHÁ 0-VIEW!",
       "buffer": "13/01/2027 (11d Studio / 13d đĩa)",
-      "status": "hot",
-      "detail": "Đã khóa 12 tập điện ảnh (CST01–11 & CST14, 0% giỏ hàng) tới 11/01 + hoàn tất 2 tập cuối CST12–13 chờ mở cửa sổ 10 ngày của TikTok!"
+      "status": "test",
+      "detail": "Khóa 12 tập tới 11/01 + sẵn CST12–13! Do kênh mới tinh 0 Following + đăng hàng loạt trên PC nên CST01 kẹt 0v → cần lướt FYP & follow 5-10 kênh thật!"
     },
     {
       "name": "Threads @nguyenchicuong1359",
       "platform": "Threads PC Autopilot",
       "followers": "0 fl",
-      "views": "629 view (499 người lạ · LIVE)",
-      "delta": "VỌT +166%! Pin Li-ion 309v · Ống hút 135v!",
+      "views": "1.023 view (816 người lạ · LIVE 01/01)",
+      "delta": "VƯỢT MỐC 1.000 VIEW (+62% sau 1 ngày)!",
       "buffer": "08/01/2027 (8d)",
       "status": "hot",
-      "detail": "98% Việt Nam! Pin Li-ion nổ 309v (#1 kênh), Ống hút 135v, Triết lí 75v & 51v; khóa 25/25 lịch tới 08/01; chờ đẩy 11 video 2D từ Hub."
+      "detail": "Pin Li-ion 314v (#1), Ống hút 192v (#2), NY2027 88v, Triết lí 56v! Khóa 25/25 lịch tới 08/01; sẵn 11 video 2D TH01–11."
     },
     {
       "name": "YouTube @PhysiCraftHSG",
       "platform": "YouTube HSG Toàn Quốc",
       "followers": "0 sub",
-      "views": "29 tổng · 27v/48h (LIVE)",
-      "delta": "ĐÃ KHÓA EP09 (09/01) + EP10 TP.HCM (11/01) + 4 SHORTS!",
+      "views": "HSG_S01 NỔ 633v/18h! (683v tổng · LIVE 01/01)",
+      "delta": "PHỄU SHORTS THẮNG ĐẬM GẤP 12,6× VIDEO DÀI!",
       "buffer": "11/01/2027 (11d · An toàn)",
       "status": "hot",
-      "detail": "ĐÃ KHÓA LỊCH EP09 (d5ax-pQS3QU) & EP10 TP.HCM (wpDwg9nRKik) kèm SEO & Playlist! Chỉ còn gắn nốt 2 Thumbnail riêng sau khi đăng nhập lại Google."
+      "detail": "HSG_S01 (Bẫy Câu 1) nổ 633v sau 18h (gấp 12,6x tổng 5 video dài 50v)! HSG_S02 lên 12:00 trưa nay; EP09 & EP10 khóa tới 11/01."
     },
     {
       "name": "Facebook #2 Nguyen Cuong",
       "platform": "FB Reels Điện Ảnh AI Phụ Huynh",
-      "followers": "1.500 fl",
-      "views": "4 Reels 393v · LỘT XÁC BÌA + AVATAR + BIO!",
-      "delta": "SHOPEE ĐÃ NỐI! Đã khóa FB2_CIN03 (05/01)!",
+      "followers": "1.500 fl (+5 mới)",
+      "views": "806 view/30d (+1.819%! · 55% người lạ)",
+      "delta": "SHOPEE ĐÃ NỐI! Tối nay 20:00 LIVE FB2_CIN01!",
       "buffer": "07/01/2027 (7d · An toàn)",
       "status": "hot",
-      "detail": "CHÍNH THỨC NỐI SHOPEE AFFILIATE + khóa FB2_CIN03 sạch (05/01)! Tối 01/01 (20:00) LIVE FB2_CIN01 + Sách Giải Mã 99,5k!"
+      "detail": "Lột xác Bìa/Avatar/Bio + nối Shopee! Lưu ý: FB2_CIN03 vừa đăng sớm 10:17 hôm nay → xóa bản trùng lịch 05/01; 20:00 tối nay LIVE FB2_CIN01 + Sách 99,5k!"
     },
     {
       "name": "Shopee Affiliate",
